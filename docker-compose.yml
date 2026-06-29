@@ -1,0 +1,6 @@
+services:
+  tarea-en-clase-devop:
+    build: .
+    container_name: tarea-en-clase-devop
+    ports:
+      - "5000:5000"
