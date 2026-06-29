@@ -76,3 +76,7 @@ jobs:
             docker stack deploy -c stack.yml tarea-en-clase-devop
 
             docker service ls
+
+            echo "==> Descargando la imagen desde GHCR"
+            
+            docker pull ghcr.io/lorecami/tarea-en-clase-devop:1.0.0
